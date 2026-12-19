@@ -20,10 +20,12 @@ Evaluation metrics
 
 5)Transformer based method:[URSCT-SESR](https://github.com/TingdiRen/URSCT-SESR),[UVZ](https://github.com/WindySprint/UVZ),[PhaseFormer](https://github.com/Mdraqibkhan/Phaseformer)
 
-## Application Experients
+## Application Experiments
 Low-light image enhancement [LOL-v1](https://daooshee.github.io/BMVC2018website/)
 
-salient object detection[U-2-Net](https://github.com/xuebinqin/U-2-Net),metric[Saliency-Evaluation-Toolbox](https://github.com/jiwei0921/Saliency-Evaluation-Toolbox)
+Salient object detection[U-2-Net](https://github.com/xuebinqin/U-2-Net),metric[Saliency-Evaluation-Toolbox](https://github.com/jiwei0921/Saliency-Evaluation-Toolbox)
+
+Semantic segmentation[suim-segmentation](https://github.com/akhellad/suim-segmentation)
 
 ## Running the Evaluation
 
